@@ -1,0 +1,9 @@
+Mets tes photos ici, avec EXACTEMENT ces noms (en .jpg, minuscules) :
+
+Accueil : hero.jpg
+Services : plateau.jpg, benne.jpg, porte-chars.jpg, conteneur.jpg, flotte.jpg, suivi.jpg
+Zones : abidjan.jpg, dakar.jpg, lome.jpg, conakry.jpg, bamako.jpg,
+        kayes.jpg, sikasso.jpg, koutiala.jpg, mopti.jpg, mines.jpg
+
+Conseil : photos de moins de 300 Ko, largeur 1200 px maximum.
+Une photo absente n'est pas grave : la carte reste bleue.
